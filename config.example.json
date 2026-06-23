@@ -1,0 +1,22 @@
+{
+  "mode": "paper",
+  "gamma_url": "https://gamma-api.polymarket.com",
+  "clob_url": "https://clob.polymarket.com",
+  "stake_usd": 2.0,
+  "max_open_positions": 5,
+  "profit_target_pct": 1.5,
+  "stop_loss_pct": 4.0,
+  "max_hold_seconds": 900,
+  "poll_interval_ms": 750,
+  "rediscover_seconds": 30,
+  "market_limit": 75,
+  "min_price": 0.05,
+  "max_price": 0.85,
+  "min_liquidity": 250.0,
+  "min_volume_24h": 500.0,
+  "min_momentum_pct": 0.35,
+  "momentum_window_ticks": 4,
+  "keywords": ["nba", "nfl", "mlb", "nhl", "ufc", "soccer", "tennis", "election", "fed"],
+  "tag_ids": [],
+  "trade_log_path": "trades.jsonl"
+}
